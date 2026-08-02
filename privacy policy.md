@@ -27,12 +27,14 @@ Masadir (مصادر) is an academic book catalog application designed for Iraqi 
 - **Bookmarks:** Stored locally on your device.
 
 ### What We Do NOT Collect
-- We do not collect your name, email address, or personal identity information.
+- We do not collect your email address.
 - We do not track your location.
 - We do not collect browsing history outside the app.
 - We do not use analytics or advertising SDKs.
 - We do not collect payment or financial information.
 - We do not collect your browsing history or search queries.
+
+> **Note on form-collected data:** When you submit the optional in-app Registration, Contact Support, or Book Suggestion forms, the data you enter (name, phone number, Telegram handle, device ID, and issue description) is transmitted to a private Telegram channel for developer review. This data is **only** collected when you actively submit a form — it is not collected automatically.
 
 ### Notifications
 - **Firebase Cloud Messaging (FCM):** Used to deliver download progress notifications. No personal data is collected by FCM beyond the device token required for push notification delivery.
